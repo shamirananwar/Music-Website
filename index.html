@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Favorite Music</title>
+
+    <style>
+        body {
+            background-color: lavender;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        h1 {
+            color: purple;
+        }
+
+        #music {
+            position: relative;
+            font-size: 50px;
+            left: 0px;
+        }
+
+        button {
+            background-color: purple;
+            color: white;
+            padding: 12px;
+            border: none;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>My Favorite Song</h1>
+    <p>Welcome to my music website!</p>
+
+    <iframe width="320" height="220"
+src="https://www.youtube.com/embed/JGwWNGJdvx8"
+        title="Music Video"
+        allowfullscreen>
+    </iframe>
+
+    <p id="music">🎵</p>
+
+    <button onclick="animateMusic()">
+        Start Animation
+    </button>
+
+    <script>
+        function animateMusic() {
+            document.getElementById("music").animate(
+                [
+                    { transform: "translateX(0px)" },
+                    { transform: "translateX(100px)" },
+                    { transform: "translateX(0px)" }
+                ],
+                {
+                    duration: 2000,
+                    iterations: 3
+                }
+            );
+        }
+    </script>
+
+</body>
+</html>
